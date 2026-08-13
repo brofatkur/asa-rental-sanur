@@ -64,16 +64,16 @@ const SanurHubServices: React.FC = () => {
             </p>
           </div>
 
-          {/* Card 4: Shower & Fresh Up */}
+          {/* Card 4: CCTV & Security */}
           <div className="bg-white dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 rounded-2xl p-4 space-y-2.5 hover:border-blue-500 transition-all shadow-xs">
             <div className="w-10 h-10 rounded-xl bg-teal-100 dark:bg-teal-950/60 text-teal-600 dark:text-teal-400 flex items-center justify-center">
-              <Droplet size={20} />
+              <ShieldCheck size={20} />
             </div>
             <h3 className="font-heading font-bold text-sm text-slate-900 dark:text-white">
-              {t('services.shower_title')}
+              {t('services.cctv_title')}
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              {t('services.shower_desc')}
+              {t('services.cctv_desc')}
             </p>
           </div>
         </div>

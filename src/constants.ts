@@ -192,29 +192,7 @@ export const ADDON_ITEMS: AddonItem[] = [
     noteEn: 'Safely store heavy luggage in CCTV lockers while taking fast boat to Nusa Penida/Lembongan/Gili',
     noteId: 'Simpan koper besar aman di loker CCTV 100m dari pelabuhan saat menyeberang fast boat ke Nusa Penida',
     isPopular: true
-  },
-  { 
-    id: 'simcard', 
-    titleEn: 'Tourist SIM Card 21GB (Telkomsel 5G Fast)', 
-    titleId: 'SIM Card Turis 21GB (Telkomsel 5G Aktif)',
-    priceOriginal: 250000, 
-    priceDiscounted: 190000, 
-    discountPercent: 24, 
-    unit: '/pcs', 
-    noteEn: 'Ready to use on arrival at Sanur, strong 5G signal in Sanur & Nusa Penida',
-    noteId: 'Langsung aktif di kantor Sanur, sinyal kuat di Sanur, Denpasar & Nusa Penida'
-  },
-  { 
-    id: 'shower_transit', 
-    titleEn: 'Fresh Up Shower & Rest Facility', 
-    titleId: 'Fasilitas Mandi & Fresh Up Transit Sanur',
-    priceOriginal: 60000, 
-    priceDiscounted: 50000, 
-    discountPercent: 16, 
-    unit: '/person', 
-    noteEn: 'Hot shower, clean towel & soap after boat trip from Nusa Penida before city tour',
-    noteId: 'Mandi air hangat, handuk bersih & sabun setelah turun dari fast boat Nusa Penida'
-  },
+  }
 ];
 
 // Rich Google 5.0 Star Positive Reviews from Travelers in Sanur & Nusa Penida

@@ -70,9 +70,7 @@ const Calculator: React.FC<CalculatorProps> = ({ selectedBikeId, onBikeChange })
   const [returnDate, setReturnDate] = useState(defaultReturn);
 
   const [selectedAddons, setSelectedAddons] = useState<Record<string, boolean>>({
-    koper_penida: false,
-    simcard: false,
-    shower_transit: false
+    koper_penida: false
   });
 
   useEffect(() => {
